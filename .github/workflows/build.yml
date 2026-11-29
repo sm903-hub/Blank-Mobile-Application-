@@ -21,10 +21,10 @@ jobs:
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v6
         with:
-          gradle-version: 8.10.2
+          gradle-version: 8.12
 
       - name: Generate Gradle Wrapper if missing
-        run: gradle wrapper --gradle-version 8.10.2
+        run: gradle wrapper --gradle-version 8.12
 
       - name: Build Debug APK
         run: ./gradlew assembleDebug
